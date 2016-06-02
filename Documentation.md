@@ -6,7 +6,9 @@ SDN-verkossa erotellaan kontrolli sekä edelleenvälitystasot toisistaan. SDN-ar
 
 OPEN NETWORKING FOUNDATION. N.d. Software-Defined Networking (SDN) Definition. Viitattu 26.5.2016. https://www.opennetworking.org/sdn-resources/sdn-definition
 
-![Kuva1](/Images/20160526_131656.jpg)
+
+![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg)  
+
 
 OverFlow- yrityksen OpenStack- nodet. OpenStack koostuu kolmesta nodesta, joista yksi on Controller-node ja kaksi Compute-nodeja. Kaikki kolme nodea ovat eristetyssä Management- verkossa.
 
