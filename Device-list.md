@@ -1,10 +1,9 @@
 | Device name        | Interfaces|
 | :-------------: |:-------------:|
-| OVS- device  | eth3 - switch, eth2 - measuring device, eth7 - D421 workstation, |
-| OpenStack- Compute 1  |       |              |   |
-| OpenStack- Compute 2  |       |              |   |
-| OpenStack- Controller  |      |              |    |
-| Router & NAT- device   |   |         |    |
-| Controller- device | | | |
-| Admin2 - workstation | | | |
-|   |   |   | |
+| OVS- device  | eth3 - switch, eth2 - measuring device (D421), eth7 - D421 workstation1, eth4 - NAT- device, eth1 - switch, eth5 - NAT- device (D407), eth6 - NAT- device (D421)|
+| OpenStack- Compute 1  | em1 - switch, eth0 - switch |
+| OpenStack- Compute 2  | em1 - switch, eth0 - switch |
+| OpenStack- Controller  | em1 - switch, eth0 - switch |
+| Router & NAT- device   | eth0 - Internet, eth1 - OVS- device |
+| Controller- device | eth0 - Internet, eth1 - switch  |
+| Admin2 - workstation | enxf4f26d17a8c8 - Internet, enp2s0 - switch  |
