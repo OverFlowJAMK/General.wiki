@@ -1,3 +1,5 @@
+Device list from operator room D406:
+
 | Device name        | Interfaces| Photo | OS |
 | :-------------: |:-------------:|:----:|:---:|
 | OVS- device  | eth3 - switch, eth2 - measuring device (D421), eth7 - D421 workstation1, eth4 - NAT- device, eth1 - switch, eth5 - NAT- device (D407), eth6 - NAT- device (D421)| ![OVS-mylly](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131715.jpg)  | Ubuntu-server 14.04  64-bit |
