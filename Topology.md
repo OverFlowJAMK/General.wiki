@@ -1,0 +1,1 @@
+![Topologia](https://github.com/OverFlowJAMK/General/blob/master/Topologia.png)
