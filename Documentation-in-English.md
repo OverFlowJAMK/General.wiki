@@ -1,11 +1,5 @@
 # Building Software Defined Network
 
-SDN-verkossa erotellaan kontrolli sekä edelleenvälitystasot toisistaan. SDN-arkkitehtuuri on nouseva. Ominaisuuksiltaan SDN-verkko on dynaaminen, hallittava, kustannustehokas ja sopeutuva, joiden ansiosta se käy hyvin suurille laajakaistoille. Arkkitehtuuri kytkee yhteen verkon hallinnan sekä edelleenvälitystoiminnot aktivoiden verkon hallinnan suoraan ohjelmoitavaksi sekä allaolevan infrastruktuurin hajamieliseksi sovelluksille sekä verkkopalveluille. SDN:lle tärkeä protokolla on OpenFlow. (OPEN NETWORKING FOUNDATION n.d.)
-
-
-
-OPEN NETWORKING FOUNDATION. N.d. Software-Defined Networking (SDN) Definition. Viitattu 26.5.2016. https://www.opennetworking.org/sdn-resources/sdn-definition
-
 ## Some devices from operator's room:
 
 ![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg)  
@@ -52,12 +46,13 @@ The next problem was that our switch had maximum MTU-value of 1500, and that GRE
 
 GRE- tunnel was created with commands "sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=192.168.142.11 local_ip=192.168.142.40”", which were set to the OVS-device, and "sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=192.168.142.40", which were set to the Open Stack.
 
-## Yhteys muihin luokkiin:
+## Connections to other classrooms:
 
 ![Pohjakuva](https://github.com/OverFlowJAMK/General/wiki/Images/pohjakuva.png)
 ![Verkkoportti 407-luokassa](https://github.com/OverFlowJAMK/General/blob/master/20160608_104129.jpg)
-Luokkien verkkojen välinen yhteys toteutettiin kytkemällä SDN- operaattorin (D406) tilassa 41.H01.21- verkkoportti KUMOS- yrityksen (D421) tilassa verkkoporttiin 41.H13.11. SDN- operaattorin ja yleisen työtilan (D407) välillä käytettävät verkkoportit ovat 41.H01.23 SDN- operaattorilla sekä 41.H03.05 yleisessä työtilassa.
-Jos del-controller komennon jälkeen ajetaan set-controller, eikä synny yhteyttä (ei näy connection_is = true), niin pitää asentaa flow manuaalisesti komennolla, ovs-ofctl add-flow br0 action=normal.
+The connections between networks of different classrooms were implemented by switching a port 41.H01.21 from SDN-operator's room (D406) to a port 41.H13.11 from Kumos- company's room (D421). The ports used for connection between SDN-operator and general working room (D407) were 41.H01.23 in SDN- operator's room and 41.H03.05 in general working room.
+
+If set-controller- command is performed after del-controller- command, and no connection is established ((connection_is = true) is not shown), a flow needs to be installed manually with command "ovs-ofctl add-flow br0 action=normal".
 
 ## ONOS:in asentaminen:
 
