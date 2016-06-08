@@ -26,13 +26,13 @@ From plug-in a individual part was disabled so that no flows is going to be crea
 ![Openswitch- agent](https://github.com/OverFlowJAMK/General/wiki/Images/jotain2.png)
 In /etc/neutron/plugins/ml2/openswitch_agent.ini- file in compute1, A native value were set to "of_interface"- spot during an installation of a controller, because otherwise dummy-value is going to be used as an interface.
 
-With command "sudo service neutron-openvswitch-agent stop" a ovs-agent of neutron is going to be stopped. If the agent would not be stopped, the controller would keep it's own settings, and that would prevent an installation of new controller, and that's why it needs to be disabled. 
+With command `sudo service neutron-openvswitch-agent stop` a ovs-agent of neutron is going to be stopped. If the agent would not be stopped, the controller would keep it's own settings, and that would prevent an installation of new controller, and that's why it needs to be disabled. 
 
 ## Installation of the controller:
-A next step is to install a controller. That is done with command "sudo ovs-vsctl set-controller br-int tcp:192.168.142.40:6633 &&  sudo ovs-vsctl set-controller br-provider tcp:192.168.142.40:6633". That's how controller is installed to both switches.
+A next step is to install a controller. That is done with command `sudo ovs-vsctl set-controller br-int tcp:192.168.142.40:6633 &&  sudo ovs-vsctl set-controller br-provider tcp:192.168.142.40:6633`. That's how controller is installed to both switches.
 
 ![Authentication of working controllers](https://github.com/OverFlowJAMK/General/wiki/Images/jotain.png)
-With command "sudo ovs-vsctl show" It's authenticates that the controllers are working. The spots Bridge br-int and Bridge br-provider it's shown that the controllers are supervised and that they are connected. A GRE-tunnel has been created.
+With command `sudo ovs-vsctl show` It's authenticates that the controllers are working. The spots Bridge br-int and Bridge br-provider it's shown that the controllers are supervised and that they are connected. A GRE-tunnel has been created.
 
 After that the ovs-agent of the neutron is going to be enabled again.
 
@@ -40,11 +40,11 @@ Finally the dummy-value is going to be set as an interface from the file /etc/ne
 
 ## MTU- value: 
 
-The next problem was that our switch had maximum MTU-value of 1500, and that GRE-tunnel only had 1500-24=1476 bytes. That was solved in a way that small enough value were set as MTU-value for an interface of virtual environment. The solution can also be that sender's MTU-value is set to small enough. The MTU-value can be changed with command ”sudo interface 'interface-name' mtu 'value'”, for example sudo interface eth0 mtu 555.
+The next problem was that our switch had maximum MTU-value of 1500, and that GRE-tunnel only had 1500-24=1476 bytes. That was solved in a way that small enough value were set as MTU-value for an interface of virtual environment. The solution can also be that sender's MTU-value is set to small enough. The MTU-value can be changed with command `sudo interface 'interface-name' mtu 'value'`, for example sudo interface eth0 mtu 555.
 
 ## GRE- tunnel:
 
-GRE- tunnel was created with commands "sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=192.168.142.11 local_ip=192.168.142.40”", which were set to the OVS-device, and "sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=192.168.142.40", which were set to the Open Stack.
+GRE- tunnel was created with commands `sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=192.168.142.11 local_ip=192.168.142.40”`, which were set to the OVS-device, and `sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=192.168.142.40`, which were set to the Open Stack.
 
 ## Connections to other classrooms:
 
@@ -54,32 +54,32 @@ The connections between networks of different classrooms were implemented by swi
 
 If set-controller- command is performed after del-controller- command, and no connection is established ((connection_is = true) is not shown), a flow needs to be installed manually with command "ovs-ofctl add-flow br0 action=normal".
 
-## ONOS:in asentaminen:
+## Installation of an ONOS:
 
-Alussa vaihdetaan käyttäjä rootiksi, jonka jälkeen mennään root- käyttäjän home-kansioon.
+An user needs to be root, and then need to go to home- directory of root- user.  
 
-sudo su
-cd /root
+`sudo su`
+`cd /root`
 
-ONOS asennettiin admin1- koneelle. Asennuksen ensimmäisessä vaiheessa asennettiin Java komenno(i)lla:
- apt-get update && \
+The ONOS were installed to admin1- device. In the first step of installation Java were installed by command:
+ `apt-get update && \
  echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \
     echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \
     echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \
     apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \
     apt-get update && \
     apt-get install -y oracle-java8-installer oracle-java8-set-default && \
-    apt-get clean && apt-get purge
+    apt-get clean && apt-get purge`.
 
-Toisessa vaiheessa ladataan ONOS sekä puretaan se.
+In the second step an ONOS is downloaded and unzipped:
 
-wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
+`wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
    tar -xf onos-1.5.1.tar.gz && \
-   mv onos-1.5.1 onos
+   mv onos-1.5.1 onos`
 
-viimeisellä komennolla nimetään purettu ONOS kansio onos-nimiseksi.
+ONOS- directory is also named "onos".
 
-Kolmannessa vaiheessa suoritetaan exportit:
+In the third step exports were performed:
 
 export HOME=/root
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle
@@ -90,8 +90,8 @@ export KARAF_LOG=/root/onos/apache-karaf-3.0.5/data/log/karaf.log
 export PATH=$PATH:$KARAF_ROOT/bin 
 export ONOS_IP=rajapinnan_ip_osoite(esim 10.0.0.8)
 
-Neljännessä vaiheessa siirrytään seuraavaan kansioon: 
-cd /root/onos/bin
-Jonka jälkeen laitetaan ONOS tulille:
-./onos
+The fourth step starts by changing a directory by the command: 
+`cd /root/onos/bin`
+and after that the ONOS will be started by the command:
+'./onos`
 
