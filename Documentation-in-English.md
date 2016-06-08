@@ -48,6 +48,8 @@ GRE- tunnel was created with commands `sudo ovs-vsctl add-port br0 gre1 – set 
 
 ## Connections to other classrooms:
 
+OverFlow is a service provider, and is providing Software Defined Network- solution to Kumos- company and for general working room.
+
 ![Pohjakuva](https://github.com/OverFlowJAMK/General/wiki/Images/pohjakuva.png)
 ![Verkkoportti 407-luokassa](https://github.com/OverFlowJAMK/General/blob/master/20160608_104129.jpg)
 The connections between networks of different classrooms were implemented by switching a port 41.H01.21 from SDN-operator's room (D406) to a port 41.H13.11 from Kumos- company's room (D421). The ports used for connection between SDN-operator and general working room (D407) were 41.H01.23 in SDN- operator's room and 41.H03.05 in general working room.
