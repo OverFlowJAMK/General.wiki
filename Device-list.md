@@ -5,6 +5,6 @@
 | OpenStack- Compute 1  | em1 - switch, eth0 - switch | ![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg) |
 | OpenStack- Compute 2  | em1 - switch, eth0 - switch |![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg) |
 | OpenStack- Controller  | em1 - switch, eth0 - switch |![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg) |
-| Router & NAT- device   | eth0 - Internet, eth1 - OVS- device | |
+| Router & NAT- device   | eth0 - Internet, eth1 - OVS- device | ![Reititin + NAT- kone](https://github.com/OverFlowJAMK/General/wiki/Images/20160530_124903.jpg)|
 | Controller- device | eth0 - Internet, eth1 - switch  | |
 | Admin2 - workstation | enxf4f26d17a8c8 - Internet, enp2s0 - switch  | |
