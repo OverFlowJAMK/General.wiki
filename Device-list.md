@@ -7,4 +7,4 @@
 | OpenStack- Controller  | em1 - switch, eth0 - switch |![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg) | |
 | Router & NAT- device   | eth0 - Internet, eth1 - OVS- device | ![Reititin + NAT- kone](https://github.com/OverFlowJAMK/General/wiki/Images/20160530_124903.jpg)| Ubuntu 14.04 64-bit |
 | Controller- device | eth0 - Internet, eth1 - switch  | Ubuntu 16.04 64-bit |
-| Admin2 - workstation | enxf4f26d17a8c8 - Internet, enp2s0 - switch | ![OverFlow](https://github.com/OverFlowJAMK/General/wiki/Images/20160526_131656.jpg) | Ubuntu 16.04 64-bit |
+| Admin2 - workstation | enxf4f26d17a8c8 - Internet, enp2s0 - switch | ![OverFlow](https://github.com/OverFlowJAMK/General/blob/master/20160608_095915.jpg) | Ubuntu 16.04 64-bit | 
