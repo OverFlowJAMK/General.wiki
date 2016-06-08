@@ -51,6 +51,7 @@ GRE- tunneli luotiin komennoilla sudo ovs-vsctl add-port br0 gre1 – set interf
 
 
 ![Pohjakuva](https://github.com/OverFlowJAMK/General/wiki/Images/pohjakuva.png)
+![Verkkoportti 407-luokassa](https://github.com/OverFlowJAMK/General/blob/master/20160608_104129.jpg)
 Luokkien verkkojen välinen yhteys toteutettiin kytkemällä SDN- operaattorin (D406) tilassa 41.H01.21- verkkoportti KUMOS- yrityksen (D421) tilassa verkkoporttiin 41.H13.11. SDN- operaattorin ja yleisen työtilan (D407) välillä käytettävät verkkoportit ovat 41.H01.23 SDN- operaattorilla sekä 41.H03.05 yleisessä työtilassa.
 Jos del-controller komennon jälkeen ajetaan set-controller, eikä synny yhteyttä (ei näy connection_is = true), niin pitää asentaa flow manuaalisesti komennolla, ovs-ofctl add-flow br0 action=normal.
 
