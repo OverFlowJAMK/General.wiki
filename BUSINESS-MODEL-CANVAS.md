@@ -1,1 +1,1 @@
-HGSHY
+![BUSINESS MODEL CANVAS](https://github.com/OverFlowJAMK/General/blob/master/BUSINESSMODELCANVAS.png)
