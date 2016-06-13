@@ -35,7 +35,7 @@ Compute1- koneen /etc/neutron/plugins/ml2/openswitch_agent.ini- tiedostossa of_i
 Komennolla sudo service neutron-openvswitch-agent stop pysäyttää neutron- ovs- agentin, joka päällä ollessaan pitäisi kontrollerin omissa asetuksissaan, mikä estäisi uuden kontrollerin asentamisen ja tulee siksi olla pois päältä.
 
 ## Kontrollerin asennus:
-Seuraava vaihe on kontrollerin asennus, joka tapahtuu komennolla sudo ovs-vsctl set-controller br-int tcp:192.168.142.40:6633 &&  sudo ovs-vsctl set-controller br-provider tcp:192.168.142.40:6633. Näin kontrolleri asennetaan molemmille kytkimille.
+Seuraava vaihe on kontrollerin asennus, joka tapahtuu komennolla ```sudo ovs-vsctl set-controller br-int tcp:192.168.142.40:6633 &&  sudo ovs-vsctl set-controller br-provider tcp:192.168.142.40:6633```. Näin kontrolleri asennetaan molemmille kytkimille.
 
 
 ![Kontrollereiden toiminnan todennus](https://github.com/OverFlowJAMK/General/wiki/Images/jotain.png)
@@ -47,11 +47,11 @@ Lopuksi asetetaan rajapinnaksi dummy- arvo, tiedostosta  /etc/neutron/plugins/ml
 
 ## MTU- arvo: 
 
-Seuraava ongelma oli se, että käytössämme olevan kytkimen maksimi MTU- arvo on 1500, sekä GRE- tunnelin maksimiarvo on 1500-24=1476 Bytea. Tämä ratkaistiin siten, että meidän tapauksessa virtuaaliympäristön rajapinnan MTU-arvoksi asetettiin riittävän pieni arvo, mutta ratkaisuksi kelpaa myös se, että asetetaan lähettäjäpään MTU- arvoksi riittävän pieni arvo. MTU-arvon muuttaminen rajapinnalle onnistuu komennolla: ”sudo interface 'interface-nimi' mtu 'arvo'”, esim. sudo interface eth0 mtu 555.
+Seuraava ongelma oli se, että käytössämme olevan kytkimen maksimi MTU- arvo on 1500, sekä GRE- tunnelin maksimiarvo on 1500-24=1476 Bytea. Tämä ratkaistiin siten, että meidän tapauksessa virtuaaliympäristön rajapinnan MTU-arvoksi asetettiin riittävän pieni arvo, mutta ratkaisuksi kelpaa myös se, että asetetaan lähettäjäpään MTU- arvoksi riittävän pieni arvo. MTU-arvon muuttaminen rajapinnalle onnistuu komennolla: ```sudo interface 'interface-nimi' mtu 'arvo'```, esim. ```sudo interface eth0 mtu 555```.
 
 ## GRE- tunneli:
 
-GRE- tunneli luotiin komennoilla sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=192.168.142.11 local_ip=192.168.142.40” OVS-myllyyn, sekä sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=192.168.142.40 Open Stackiin.
+GRE- tunneli luotiin komennoilla ```sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=20.0.0.1 local_ip=20.0.0.2"``` Open Stackin Controlleriin, sekä ```sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=20.0.0.3``` Open Stackin Compute1- koneelle.
 
 ## Yhteys muihin luokkiin:
 
