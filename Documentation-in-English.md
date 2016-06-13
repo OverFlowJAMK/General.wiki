@@ -44,7 +44,7 @@ The next problem was that our switch had maximum MTU-value of 1500, and that GRE
 
 ## GRE- tunnel:
 
-GRE- tunnel was created with commands `sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=192.168.142.11 local_ip=192.168.142.40”`, which were set to the OVS-device, and `sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=192.168.142.40`, which were set to the Open Stack.
+GRE- tunnel was created with commands ```sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=20.0.0.1 local_ip=20.0.0.2"````, which were set to the Controller-node of Open Stack, and ```sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=20.0.0.3```, which were set to the Compute1-node of Open Stack.
 
 ## Connections to other classrooms:
 
