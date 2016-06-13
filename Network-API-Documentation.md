@@ -56,7 +56,7 @@ http://*/network/api/v0.1/device
 | device | MAC-address of the device | required |
 
 #### Example response
-`{"success": "true"}`
+`{"result": [{"success": "true"}]}`
 
 ## DELETE device
 Removes device from network
@@ -78,4 +78,4 @@ http://*/network/api/v0.1/device
 | device | MAC-address of the device | required |
 
 #### Example response
-`{"success": "true"}`
+`{"result": [{"success": "true"}]}`
