@@ -32,7 +32,7 @@ Plug-in:sta yksittäinen osa otettiin pois päältä, jotta floweja ei asetettai
 ![Openswitch- agent](https://github.com/OverFlowJAMK/General/wiki/Images/jotain2.png)
 Compute1- koneen /etc/neutron/plugins/ml2/openswitch_agent.ini- tiedostossa of_interface- kohtaan asetetaan native- arvo kontrollerin asennuksen ajaksi, muuten dummy- arvo on käytössä rajapintana. 
 
-Komennolla sudo service neutron-openvswitch-agent stop pysäyttää neutron- ovs- agentin, joka päällä ollessaan pitäisi kontrollerin omissa asetuksissaan, mikä estäisi uuden kontrollerin asentamisen ja tulee siksi olla pois päältä.
+```Komennolla sudo service neutron-openvswitch-agent stop``` pysäytetään neutron- ovs- agentti, joka päällä ollessaan pitäisi kontrollerin omissa asetuksissaan, mikä estäisi uuden kontrollerin asentamisen ja tulee siksi olla pois päältä.
 
 ## Kontrollerin asennus:
 Seuraava vaihe on kontrollerin asennus, joka tapahtuu komennolla ```sudo ovs-vsctl set-controller br-int tcp:192.168.142.40:6633 &&  sudo ovs-vsctl set-controller br-provider tcp:192.168.142.40:6633```. Näin kontrolleri asennetaan molemmille kytkimille.
@@ -60,30 +60,30 @@ OverFlow on palveluntarjoaja, joka tarjoaa SDN- verkon Kumos- nimiselle yritykse
 ![Pohjakuva](https://github.com/OverFlowJAMK/General/wiki/Images/pohjakuva.png)
 ![Verkkoportti 407-luokassa](https://github.com/OverFlowJAMK/General/blob/master/20160608_104129.jpg)
 Luokkien verkkojen välinen yhteys toteutettiin kytkemällä SDN- operaattorin (D406) tilassa 41.H01.21- verkkoportti KUMOS- yrityksen (D421) tilassa verkkoporttiin 41.H13.11. SDN- operaattorin ja yleisen työtilan (D407) välillä käytettävät verkkoportit ovat 41.H01.23 SDN- operaattorilla sekä 41.H03.05 yleisessä työtilassa.
-Jos del-controller komennon jälkeen ajetaan set-controller, eikä synny yhteyttä (ei näy connection_is = true), niin pitää asentaa flow manuaalisesti komennolla, ovs-ofctl add-flow br0 action=normal.
+Jos del-controller komennon jälkeen ajetaan set-controller, eikä synny yhteyttä (ei näy connection_is = true), niin pitää asentaa flow manuaalisesti komennolla ```ovs-ofctl add-flow br0 action=normal```.
 
 ## ONOS:in asentaminen:
 
 Alussa vaihdetaan käyttäjä rootiksi, jonka jälkeen mennään root- käyttäjän home-kansioon.
 
-sudo su
-cd /root
+```sudo su```
+```cd /root```
 
 ONOS asennettiin admin1- koneelle. Asennuksen ensimmäisessä vaiheessa asennettiin Java komenno(i)lla:
- apt-get update && \
+ ```apt-get update && \
  echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \
     echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \
     echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \
     apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \
     apt-get update && \
     apt-get install -y oracle-java8-installer oracle-java8-set-default && \
-    apt-get clean && apt-get purge
+    apt-get clean && apt-get purge```
 
 Toisessa vaiheessa ladataan ONOS sekä puretaan se.
 
-wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
+```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
    tar -xf onos-1.5.1.tar.gz && \
-   mv onos-1.5.1 onos
+   mv onos-1.5.1 onos```
 
 viimeisellä komennolla nimetään purettu ONOS kansio onos-nimiseksi.
 
@@ -99,8 +99,8 @@ export PATH=$PATH:$KARAF_ROOT/bin
 export ONOS_IP=rajapinnan_ip_osoite(esim 10.0.0.8)
 
 Neljännessä vaiheessa siirrytään seuraavaan kansioon: 
-cd /root/onos/bin
+```cd /root/onos/bin```
 Jonka jälkeen laitetaan ONOS tulille:
-./onos
+```./onos```
 
 
