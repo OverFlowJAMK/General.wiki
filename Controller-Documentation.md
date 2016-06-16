@@ -27,12 +27,21 @@ Run CLI <br \>
 Define close operation <br \>
 `net.stop()`
 
-### Controller
+When script is done it runs like a normal python script <br \>
+`sudo python topo.py`
+
+### Controller (Ryu)
 - Current controller code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/dev.py
+
+To run this script: <br \>
+`sudo ryu-manager dev.py`
 
 ### REST api
 - Current api code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/restdev.py
 - Current api documentatin can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
+
+When script is done it runs like a normal python script <br \>
+`sudo python restdev.py`
 
 ### Librarys
 
