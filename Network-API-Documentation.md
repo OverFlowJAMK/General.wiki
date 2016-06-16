@@ -79,3 +79,9 @@ http://*/network/api/v0.1/device
 
 #### Example response
 `{"result": [{"success": "true"}]}`
+
+### Example tests by using curl
+- `curl -H "Content-Type: application/json" -X GET 127.0.0.1:5000/network/api/v0.1/devices -v`
+- `curl -H "Content-Type: application/json" -X GET 127.0.0.1:5000/network/api/v0.1/device -d '{"device":"00:00:00:00:00:01"}' -v`
+- `curl -H "Content-Type: application/json" -X POST 127.0.0.1:5000/network/api/v0.1/device -d '{"device":"00:00:00:00:00:01"}' -v`
+- `curl -H "Content-Type: application/json" -X DELETE 127.0.0.1:5000/network/api/v0.1/device -d '{"device":"00:00:00:00:00:01"}' -v`
