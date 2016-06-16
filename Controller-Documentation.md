@@ -34,7 +34,7 @@ When script is done it runs like a normal python script <br \>
 - Current controller code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/dev.py
 
 To run this script: <br \>
-`sudo ryu-manager dev.py`
+`ryu-manager dev.py`
 
 ### REST api
 - Current api code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/restdev.py
@@ -47,7 +47,7 @@ In code add current machine's ip to host parameter <br \>
 `app.run(host='192.168.142.50')`
 
 When script is done it runs like a normal python script <br \>
-`sudo python restdev.py`
+`python restdev.py`
 
 ### Librarys
 
