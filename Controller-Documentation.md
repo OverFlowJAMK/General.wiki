@@ -32,6 +32,8 @@ When script is done it runs like a normal python script <br \>
 
 ### Controller (Ryu)
 - Current controller code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/dev.py
+- Code is based on simple switch for openflow 1.3 example which can be found from https://github.com/osrg/ryu/blob/master/ryu/app/simple_switch_13.py
+
 
 To run this script: <br \>
 `sudo ryu-manager dev.py`
@@ -69,6 +71,7 @@ REST
 
 - http://ryu.readthedocs.io/en/latest/ofproto_v1_3_ref.html
 - http://ryu.readthedocs.io/en/latest/writing_ryu_app.html
+- https://github.com/osrg/ryu/blob/master/ryu/app/simple_switch_13.py
 
 #### REST with flask-restful library
 
