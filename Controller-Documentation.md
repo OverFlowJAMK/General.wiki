@@ -28,7 +28,26 @@ Define close operation <br \>
 `net.stop()`
 
 ### Controller
+- Current controller code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/dev.py
 
+### REST api
+- Current api code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/restdev.py
+- Current api documentatin can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
+
+### Librarys
+
+Pip is needed for installing external librarys <br \>
+Example: `sudo pip install requests`
+
+Current external librarys are:
+
+Controller
+- Requests
+
+REST
+- Flask
+- Flask-restful
+- Flask-httpauth (for authentication, not implemented yet)
 
 ### Useful links
 #### Ryu and openflow:
