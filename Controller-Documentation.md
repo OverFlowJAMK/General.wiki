@@ -1,5 +1,5 @@
 ### Creating custom topology to mininet
-Current topology code can be found from https://github.com/OverFlowJAMK/General/blob/master/topo.py
+- Current topology code can be found from https://github.com/OverFlowJAMK/General/blob/master/topo.py
 
 Initialize network and disable mininet's own controller <br \>
 `net = Mininet( controller=None )`
@@ -38,7 +38,7 @@ To run this script: <br \>
 
 ### REST api
 - Current api code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/restdev.py
-- Current api documentatin can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
+- Current api documentation can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
 
 When script is done it runs like a normal python script <br \>
 `sudo python restdev.py`
