@@ -1,0 +1,42 @@
+### Creating custom topology to mininet
+Current topology code can be found from https://github.com/OverFlowJAMK/General/blob/master/topo.py
+
+Initialize network and disable mininet's own controller <br \>
+`net = Mininet( controller=None )`
+
+Add switches in network to listen our controller <br \>
+`net.addController( 'c0', controller=RemoteController, ip='192.168.142.50', port=6633 )`
+
+Add hosts and give them name, ip and mac-address <br \>
+(Remember to add these to variables like h1, h2 etc to be able link them later) <br \>
+`h1 = net.addHost( 'h1', ip='10.0.0.101', mac='00:00:00:00:00:01' )`
+
+Add switches and define that those use OpenFlow protocol version 1.3 <br \>
+(Remember to add these to variables like s1, s2 etc to be able link them later) <br \>
+`s1 = net.addSwitch( 's1', protocols='OpenFlow13' )`
+
+Link hosts and switches together <br \>
+`net.addLink( h1, s1 )`
+
+Start network <br \>
+`net.start()`
+
+Run CLI <br \>
+`CLI( net )`
+
+Define close operation <br \>
+`net.stop()`
+
+### Useful links
+#### Ryu and openflow:
+
+- http://ryu.readthedocs.io/en/latest/ofproto_v1_3_ref.html
+- http://ryu.readthedocs.io/en/latest/writing_ryu_app.html
+
+#### REST with flask-restful library
+
+- https://github.com/miguelgrinberg/REST-tutorial/blob/master/rest-server-v2.py#L91
+
+#### VIM cheatsheet
+
+- http://vim.rtorr.com/
