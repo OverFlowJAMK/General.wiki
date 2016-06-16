@@ -1,3 +1,5 @@
+(*) Address where API cand be found
+
 ## GET devices
 Returns mac-addresses of measuring devices which is currently allowed in network
 
