@@ -43,7 +43,7 @@ To run this script: <br \>
 - Current api documentation can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
 
 To access API from outside network
-Open port from iptables: <br \>
+open port from iptables: <br \>
 `sudo iptables -I INPUT -p tcp --dport 5000 -j ACCEPT` <br \>
 In code add current machine's ip to host parameter <br \>
 `app.run(host='192.168.142.50')`
