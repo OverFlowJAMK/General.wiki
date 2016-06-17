@@ -7,3 +7,9 @@ As a big market company, we want reliable Internet connection to all sites so th
 + Operator's workers cable new network to new shopping centers.
 + Operator's workers connect end devices to network.
 + Operator's workers configure connections to be secure.  
+
+## Blueprint diagram
+
+## Exceptions
+
+## End result
