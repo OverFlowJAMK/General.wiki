@@ -38,6 +38,15 @@ When script is done it runs like a normal python script <br \>
 To run this script: <br \>
 `sudo ryu-manager dev.py`
 
+
+Commands:
+
+`sudo ovs-vsctl show` <br />
+Lists bridges and shows if switch is connected to controller <br />
+
+`sudo ovs-ofctl dump-flows <switch>` <br />
+Dumps switch flows (change switch name) <br />
+
 ### REST api
 - Current api code can be found from https://github.com/OverFlowJAMK/General/blob/master/controller/restdev.py
 - Current api documentation can be found from https://github.com/OverFlowJAMK/General/wiki/Network-API-Documentation
