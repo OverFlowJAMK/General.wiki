@@ -8,11 +8,11 @@ Add switches in network to listen our controller <br \>
 `net.addController( 'c0', controller=RemoteController, ip='192.168.142.50', port=6633 )`
 
 Add hosts and give them name, ip and mac-address <br \>
-(Remember to add these to variables like h1, h2 etc to be able link them later) <br \>
+(Remember to add these to variables like h1, h2 etc to be able to link them later) <br \>
 `h1 = net.addHost( 'h1', ip='10.0.0.101', mac='00:00:00:00:00:01' )`
 
 Add switches and define that those use OpenFlow protocol version 1.3 <br \>
-(Remember to add these to variables like s1, s2 etc to be able link them later) <br \>
+(Remember to add these to variables like s1, s2 etc to be able to link them later) <br \>
 `s1 = net.addSwitch( 's1', protocols='OpenFlow13' )`
 
 Link hosts and switches together <br \>
