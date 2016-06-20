@@ -123,6 +123,6 @@ Neljännessä vaiheessa siirrytään seuraavaan kansioon:
 
 Jonka jälkeen laitetaan ONOS tulille:
 
-```./onos```
+./onos
 
 
