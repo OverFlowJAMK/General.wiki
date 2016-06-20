@@ -39,7 +39,7 @@ Seuraava vaihe on kontrollerin asennus, joka tapahtuu komennolla ```sudo ovs-vsc
 
 
 ![Kontrollereiden toiminnan todennus](https://github.com/OverFlowJAMK/General/wiki/Images/jotain.png)
-Komennolla sudo ovs-vsctl show todennetaan kontrollereiden toimivan. Kohdista Bridge br-int ja Bridge br-provider nähdään, että kontrollerit ovat ohjattu ja ne ovat yhdistetty, GRE- tunneli on luotu.
+Komennolla ```sudo ovs-vsctl show``` todennetaan kontrollereiden toimivan. Kohdista Bridge br-int ja Bridge br-provider nähdään, että kontrollerit ovat ohjattu ja ne ovat yhdistetty, GRE- tunneli on luotu.
 
 Tämän jälkeen neutron ovs-agentti laitetaan takaisin päälle.
 
