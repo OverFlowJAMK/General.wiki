@@ -10,7 +10,7 @@ As a big market company, we want reliable Internet connection to all sites so th
 
 ## Blueprint diagram
 
-![Blueprint of the use case](https://github.com/OverFlowJAMK/General/blob/master/Blueprint%282%29)
+![Blueprint of the use case](https://github.com/OverFlowJAMK/General/wiki/Blueprint(2))
 
 ## Exceptions
 
