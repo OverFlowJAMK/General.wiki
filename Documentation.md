@@ -70,37 +70,56 @@ Alussa vaihdetaan käyttäjä rootiksi, jonka jälkeen mennään root- käyttäj
 ```cd /root```
 
 ONOS asennettiin admin1- koneelle. Asennuksen ensimmäisessä vaiheessa asennettiin Java komenno(i)lla:
- ```apt-get update && \
- echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \
-    echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \
-    echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \
-    apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \
-    apt-get update && \
-    apt-get install -y oracle-java8-installer oracle-java8-set-default && \
-    apt-get clean && apt-get purge```
+
+ ```apt-get update && \```
+
+ ```echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \```
+
+ ```echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \```
+
+ ```echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \```
+
+ ```apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \```
+
+ ```apt-get update && \```
+
+ ```apt-get install -y oracle-java8-installer oracle-java8-set-default && \```
+
+ ```apt-get clean && apt-get purge```
 
 Toisessa vaiheessa ladataan ONOS sekä puretaan se.
 
-```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
-   tar -xf onos-1.5.1.tar.gz && \
-   mv onos-1.5.1 onos```
+```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \```
+
+```tar -xf onos-1.5.1.tar.gz && \```
+```mv onos-1.5.1 onos```
 
 viimeisellä komennolla nimetään purettu ONOS kansio onos-nimiseksi.
 
 Kolmannessa vaiheessa suoritetaan exportit:
 
-export HOME=/root
-export JAVA_HOME=/usr/lib/jvm/java-8-oracle
-export ONOS_ROOT=/root/onos
-export KARAF_VERSION=3.0.5
-export KARAF_ROOT=/root/onos/apache-karaf-3.0.5
-export KARAF_LOG=/root/onos/apache-karaf-3.0.5/data/log/karaf.log
-export PATH=$PATH:$KARAF_ROOT/bin 
-export ONOS_IP=rajapinnan_ip_osoite(esim 10.0.0.8)
+```export HOME=/root```
 
-Neljännessä vaiheessa siirrytään seuraavaan kansioon: 
+```export JAVA_HOME=/usr/lib/jvm/java-8-oracle```
+
+```export ONOS_ROOT=/root/onos```
+
+```export KARAF_VERSION=3.0.5```
+
+```export KARAF_ROOT=/root/onos/apache-karaf-3.0.5```
+
+```export KARAF_LOG=/root/onos/apache-karaf-3.0.5/data/log/karaf.log```
+
+```export PATH=$PATH:$KARAF_ROOT/bin```
+ 
+```export ONOS_IP=rajapinnan_ip_osoite(esim 10.0.0.8)```
+
+Neljännessä vaiheessa siirrytään seuraavaan kansioon:
+ 
 ```cd /root/onos/bin```
+
 Jonka jälkeen laitetaan ONOS tulille:
+
 ```./onos```
 
 
