@@ -40,11 +40,11 @@ Finally the dummy-value is going to be set as an interface from the file /etc/ne
 
 ## MTU- value: 
 
-The next problem was that our switch had maximum MTU-value of 1500, and that GRE-tunnel only had 1500-24=1476 bytes. That was solved in a way that small enough value were set as MTU-value for an interface of virtual environment. The solution can also be that sender's MTU-value is set to small enough. The MTU-value can be changed with command ```sudo interface 'interface-name' mtu 'value'```, for example ```sudo interface eth0 mtu 555```.
+The next problem was that our switch had maximum MTU-value of 1500, and that GRE-tunnel only had 1500-24=1476 bytes. That was solved in a way that small enough value were set as MTU-value for an interface of virtual environment. The solution can also be that sender's MTU-value is set to small enough. The MTU-value can be changed with command ```sudo interface 'interface-name' mtu 'value'```, for example ```sudo interface eth0 mtu 1460```.
 
 ## GRE- tunnel:
 
-GRE- tunnel was created with commands ```sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:”remote_ip=20.0.0.1 local_ip=20.0.0.2"```, which were set to the Controller-node of Open Stack, and ```sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:remote_ip=20.0.0.3```, which were set to the Compute1-node of Open Stack.
+GRE- tunnel was created with commands ```sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:df_default=false remote_ip=20.0.0.1```, which were set to the Controller-node of Open Stack, and ```sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:df_default=false remote_ip=20.0.0.3```, which were set to the Compute1-node of Open Stack.
 
 ## Connections to other classrooms:
 
