@@ -70,14 +70,16 @@ Alussa vaihdetaan käyttäjä rootiksi, jonka jälkeen mennään root- käyttäj
 ```cd /root```
 
 ONOS asennettiin admin1- koneelle. Asennuksen ensimmäisessä vaiheessa asennettiin Java komenno(i)lla:
+----------------------------------------------------------------------------------------------------------------------
+```apt-get update && \```
 
- ```apt-get update && \```
+  ```echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \```
 
- ```echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \```
+ ```echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d
+/webupd8team-java.list && \```
 
- ```echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \```
-
- ```echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \```
+ ```echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d
+/webupd8team-java.list && \```
 
  ```apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \```
 
@@ -87,11 +89,14 @@ ONOS asennettiin admin1- koneelle. Asennuksen ensimmäisessä vaiheessa asennett
 
  ```apt-get clean && apt-get purge```
 
+------------------------------------------------------------------------------------------------------------------
+
 Toisessa vaiheessa ladataan ONOS sekä puretaan se.
 
 ```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \```
 
 ```tar -xf onos-1.5.1.tar.gz && \```
+
 ```mv onos-1.5.1 onos```
 
 viimeisellä komennolla nimetään purettu ONOS kansio onos-nimiseksi.
