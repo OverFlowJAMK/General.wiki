@@ -10,8 +10,10 @@ As a big market company, we want reliable Internet connection to all sites so th
 
 ## Blueprint diagram
 
-![Blueprint of the use case](https://github.com/OverFlowJAMK/General/Blueprint.png)
 
 ## Exceptions
 
+
 ## End result
+
+Customer company have access to Internet.
