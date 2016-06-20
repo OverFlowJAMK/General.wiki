@@ -115,5 +115,5 @@ The fourth step starts by changing a directory by the command:
 
 and after that the ONOS will be started by the command:
 
-./onos
+./onos-service
 
