@@ -13,7 +13,7 @@ As a big market company, we want reliable Internet connection to all sites so th
 
 ## Blueprint diagram
 
-![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase1.png)
+![Kuva]()
 
 ## Exceptions
 
