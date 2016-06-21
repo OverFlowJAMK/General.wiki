@@ -10,7 +10,7 @@ An old datacenter has already it's network, but wants to upgrade it to a newer t
 
 ## Use case description
 
-+ A customer hears about an SDN- operator.
++ A customer hears about an operator.
 + The customer contacts to operator by e-mail.
 + E-mail changing.
 + A specialist goes and looks the customer's existing datacenter- environment.
