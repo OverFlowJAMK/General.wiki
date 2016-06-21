@@ -11,4 +11,3 @@ The customer have already Internet connection, but isn't able to upgrade/downgra
 ## Use case description
 
 + The customers contacts an operator's customer service.
-+ 
