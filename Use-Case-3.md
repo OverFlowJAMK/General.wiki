@@ -1,4 +1,4 @@
-As a clothing company, we want Internet connection so that we can advertise our company
+As a clothing company, we want fast enough and reliable Internet connection so that we can have online customer service in our company.
 
 ## Diagram
 
@@ -6,8 +6,9 @@ Actor: Clothing company
 
 ## Preinformation
 
-The new company in clothing field is going to start it's business and is looking an operator to provide a network solution.
+The company in clothing field has it's business going on, but don't have Internet access yet.
 
 ## Use case description
 
-Negotiate with operator how to implement network solution.
++ A customer calls to an operator's customer service, and asks it's best offer.
++ The customer chooses most suitable connection.
