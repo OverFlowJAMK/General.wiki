@@ -12,3 +12,7 @@ The company in clothing field has it's business going on, but don't have Interne
 
 + A customer calls to an operator's customer service, and asks it's best offer.
 + The customer chooses most suitable connection.
+
+##Blueprint diagram
+
+![Kuva]()
