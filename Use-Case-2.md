@@ -20,4 +20,4 @@ An old datacenter has already it's network, but wants to upgrade it to a newer t
 
 ##Blueprint diagram
 
-![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_datacenter.png)
+![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase2.png)
