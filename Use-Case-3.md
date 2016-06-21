@@ -15,4 +15,4 @@ The company in clothing field has it's business going on, but don't have Interne
 
 ##Blueprint diagram
 
-![Kuva]()
+![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase3.png)
