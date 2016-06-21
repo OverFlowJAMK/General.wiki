@@ -6,12 +6,17 @@ Actor: Datacenter
 
 ## Preinformation
 
-An old datacenter has already it's network, but needs to upgrade it to a newer technology. 
+An old datacenter has already it's network, but wants to upgrade it to a newer technology. 
 
 ## Use case description
 
-The new Software Defined Network is going to be build.
-The older technology is going to be stopped after the new is functioning properly.
++ A customer hears about an SDN- operator.
++ The customer contacts to operator by e-mail.
++ E-mail changing.
++ A specialist goes and looks the customer's existing datacenter- environment.
++ The operator makes an offer to customer about costs of new possible devices and work.
++ Contract is going to be signed if the customer accepts it.
++ The operator begins its work in customer's environment.
 
 ##Blueprint diagram
 
