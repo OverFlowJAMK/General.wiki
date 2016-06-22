@@ -69,6 +69,31 @@ cfg.StrOpt('of_interface', default='ovs-ofctl',
        help=_("OpenFlow interface to use.")),
 ```
 
+# Disabling Openstack Firewall
+
+_tested on kilo and juno_
+
+People usually want to do this because the anti-spoofing rules are dropping packets transmitted by Nova instances that do not have the source MAC or IP address that was allocated to the instance.
+
+But Nova needs a security groups API or it will refuse to start instances. It needs to be configured to use its own or Neutron's. Here we configure it to use the Nova security groups API, but disable nova-compute (and the Neutron L2 agent - just to be sure) from applying any iptables rules.    
+
+## On each controller and compute node, change:
+
+    # /etc/neutron/plugins/ml2/ml2_conf.ini
+    [securitygroup]
+    enable_security_group = False
+    firewall_driver = neutron.agent.firewall.NoopFirewallDriver
+
+
+To stop nova-compute from creating the iptables rules, configure it to use its Noop driver:
+
+    # /etc/nova/nova.conf
+    [DEFAULT]
+    security_group_api = nova
+    firewall_driver = nova.virt.firewall.NoopFirewallDriver
+
+Restart all neutron-server, neutron-openvswitch-agent, nova-api and nova-compute services.
+
 ## Connections to other classrooms:
 
 OverFlow is a service provider, and is providing Software Defined Network- solution to Kumos- company and for general working room.
