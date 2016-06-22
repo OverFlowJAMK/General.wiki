@@ -13,3 +13,7 @@ This case is used whenever the customer wants to upgrade/downgrade connection.
 
 + The customers contacts an operator's customer service.
 + The customer service recommends other possible network connections that better suits to the customer.
+
+## Blueprint diagram
+
+![Kuva] ()
