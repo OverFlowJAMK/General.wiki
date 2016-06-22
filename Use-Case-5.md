@@ -18,3 +18,14 @@ The customer already has Internet connections for it's sites, but wants to upgra
 
 ![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase5.png)
 
+## Exceptions
+
+| Code | Name | What to do |
+
+| :---: | :---: | :---: |
+
+| Ex1 | Other operator offers better solution and/or cheaper price to the customer |Lower the price, plan other solutions  |
+
+## End result
+
+The customer has improved information security.
