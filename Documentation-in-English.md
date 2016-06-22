@@ -51,7 +51,7 @@ GRE- tunnel was created with commands ```sudo ovs-vsctl add-port br0 gre1 – se
 ## Change the following files in compute1 and Controller as they are presented below (look at dummy):
 `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/main.py`
 ```
-_main_modules = {
+# _main_modules = {
     'ovs-ofctl': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
                  'ovs_ofctl.main',
     'native': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
@@ -64,7 +64,7 @@ _main_modules = {
 and... `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/common/config.py`
 
 ```
-cfg.StrOpt('of_interface', default='ovs-ofctl',
+# cfg.StrOpt('of_interface', default='ovs-ofctl',
        choices=['ovs-ofctl', 'native', 'dummy'],
        help=_("OpenFlow interface to use.")),
 ```
