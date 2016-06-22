@@ -16,3 +16,13 @@ The company in clothing field has it's business going on, but don't have Interne
 ##Blueprint diagram
 
 ![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase3.png)
+
+## Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | The customer has better offer from other company | Lower the price if possible |
+
+## End result
+
+The customer have connection for it's need.
