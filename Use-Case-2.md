@@ -21,3 +21,10 @@ An old datacenter has already it's network, but wants to upgrade it to a newer t
 ##Blueprint diagram
 
 ![Kuva](https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase2.png)
+
+## Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Customer don't accept proposed solution | New proposion, lower price, explain more about benefits of the solution |
+| Ex2 | Operator's solution isn't possible to implement in customer's existing environment | Propose that operator can make enough changes to make possible to implement it's solution|
