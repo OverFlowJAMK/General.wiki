@@ -46,6 +46,29 @@ The next problem was that our switch had maximum MTU-value of 1500, and that GRE
 
 GRE- tunnel was created with commands ```sudo ovs-vsctl add-port br0 gre1 – set interface gre1 type=gre options:df_default=false options:remote_ip=20.0.0.1```, which were set to the Controller-node of Open Stack, and ```sudo ovs-vsctl add-port br-provider gre0 – set interface gre0 type=gre options:df_default=false options:remote_ip=20.0.0.3```, which were set to the Compute1-node of Open Stack.
 
+
+
+## Change the following files in compute1 and Controller as they are presented below (look at dummy):
+`/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/main.py`
+```
+_main_modules = {
+    'ovs-ofctl': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
+                 'ovs_ofctl.main',
+    'native': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
+                 'native.main',
+    'dummy': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
+                 'dummy.main',
+}
+```
+
+and... `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/common/config.py`
+
+```
+cfg.StrOpt('of_interface', default='ovs-ofctl',
+       choices=['ovs-ofctl', 'native', 'dummy'],
+       help=_("OpenFlow interface to use.")),
+```
+
 ## Connections to other classrooms:
 
 OverFlow is a service provider, and is providing Software Defined Network- solution to Kumos- company and for general working room.
