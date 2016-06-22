@@ -17,3 +17,13 @@ This case is used whenever the customer wants to upgrade/downgrade connection.
 ## Blueprint diagram
 
 ![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase4.png)
+
+## Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Other operator has better options for customer's needs | Lower the price if possible |
+
+## End result
+
+The customer has connection, and is able to change it if needed.
