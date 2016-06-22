@@ -13,3 +13,8 @@ The customer already has Internet connections for it's sites, but wants to upgra
 + The customer contacts to operator's customer service and asks an offer.
 + Operator's workers go to sites and installs and configures new settings.
 + The customer can contact customer service if problems occur later.
+
+## Blueprint diagram
+
+
+
