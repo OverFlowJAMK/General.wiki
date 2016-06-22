@@ -16,5 +16,5 @@ The customer already has Internet connections for it's sites, but wants to upgra
 
 ## Blueprint diagram
 
-
+![Kuva] ()
 
