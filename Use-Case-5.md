@@ -21,9 +21,7 @@ The customer already has Internet connections for it's sites, but wants to upgra
 ## Exceptions
 
 | Code | Name | What to do |
-
 | :---: | :---: | :---: |
-
 | Ex1 | Other operator offers better solution and/or cheaper price to the customer |Lower the price, plan other solutions  |
 
 ## End result
