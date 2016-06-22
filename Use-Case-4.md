@@ -6,8 +6,10 @@ Actor: Customer
 
 ## Preinformation
 
-The customer have already Internet connection, but isn't able to upgrade/downgrade it.
+The customer have already Internet connection.
+This case is used whenever the customer wants to upgrade/downgrade connection. 
 
 ## Use case description
 
 + The customers contacts an operator's customer service.
++ The customer service recommends other possible network connections that better suits to the customer.
