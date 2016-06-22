@@ -1,12 +1,18 @@
 ##DNS
+Domain Name System
+
+##Description
+The idea is that we have our own domain server in a local network as well as forwarding and local cache.
 
 
-#Description
+##Functional Requirements
+- Forwards traffic
+- Creates our local domain "over.fl"
+- Caches Addr -> Name
+- Converts local ip-addresses into names. 
 
-#Functional Requirements
+##Non-Functional Requirements
 
-#Non-Functional Requirements
+##Definitions
 
-#Definitions
-
-#Testing Notes
+##Testing Notes
