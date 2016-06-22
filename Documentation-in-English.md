@@ -69,10 +69,7 @@ and... `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch
        help=_("OpenFlow interface to use.")),
 ```
 
-# Disabling Openstack Firewall
-
-_tested on kilo and juno_
-
+# Disabling Openstack Firewall  
 People usually want to do this because the anti-spoofing rules are dropping packets transmitted by Nova instances that do not have the source MAC or IP address that was allocated to the instance.
 
 But Nova needs a security groups API or it will refuse to start instances. It needs to be configured to use its own or Neutron's. Here we configure it to use the Nova security groups API, but disable nova-compute (and the Neutron L2 agent - just to be sure) from applying any iptables rules.    
