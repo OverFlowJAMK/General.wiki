@@ -16,5 +16,5 @@ The customer already has Internet connections for it's sites, but wants to upgra
 
 ## Blueprint diagram
 
-![Kuva] ()
+![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase5.png)
 
