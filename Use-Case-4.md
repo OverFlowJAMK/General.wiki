@@ -16,4 +16,4 @@ This case is used whenever the customer wants to upgrade/downgrade connection.
 
 ## Blueprint diagram
 
-![Kuva] ()
+![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase4.png)
