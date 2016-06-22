@@ -1,12 +1,15 @@
-##Router
+##Router description
+Router is forwarding all traffic to labranet/funet through our router.  
 
+##Functional Requirements  
+- Forwards traffic  
+- No bottlenecking  
 
-#Description
+##Non-Functional Requirements
+- Is fast  
 
-#Functional Requirements
+##Definitions
 
-#Non-Functional Requirements
+##Testing Notes
 
-#Definitions
-
-#Testing Notes
+- Test1 
