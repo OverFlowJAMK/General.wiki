@@ -16,7 +16,8 @@ DHCPD is leasing ip-addresses in our private network.
 
 ##Definitions
 
+- This service should work in D407, D406, D421
 
 ##Testing Notes
 
-Test1. We configured DHCP and started the daemon. It works. Yay.
+- Test1. We configured DHCP and started the daemon. It works. Yay.
