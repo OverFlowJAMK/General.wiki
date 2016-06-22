@@ -12,4 +12,4 @@ Router is forwarding all traffic to labranet/funet through our router.
 
 ##Testing Notes
 
-- Test1 
+- Test1. Set up the router onto a computer and let it do it's work. 
