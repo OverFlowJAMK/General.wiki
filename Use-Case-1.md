@@ -1,4 +1,4 @@
-As a big market company, we want reliable Internet connection to all sites so that we can mange transactions.
+As a big market company, we want reliable Internet connection to all sites so that we can manage transactions.
 
 ## Preinformation
 + The company is starting it's business, and it is building new shopping centers around a country, and they all need also Internet accesses.
@@ -17,7 +17,11 @@ As a big market company, we want reliable Internet connection to all sites so th
 
 ## Exceptions
 
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | Customer don't accept proposed solution | New proposed solution, lower price, explain more about benefits of the service  |
 
 ## End result
 
 Customer company have access to Internet.
+
