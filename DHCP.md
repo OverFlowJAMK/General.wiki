@@ -5,11 +5,11 @@ Dynamic Host Configuration Protocol daemon
 DHCPD is leasing ip-addresses in our private network.
 
 #Functional Requirements
-'''-It works
+-It works
 -Leases IP-addresses
 -Creates sub-networks
 -Has to work properly in our network
--IP range'''
+-IP range
 
 #Non-Functional Requirements
 -
@@ -19,4 +19,4 @@ DHCPD is leasing ip-addresses in our private network.
 
 #Testing Notes
 
-'Test1. We configured DHCP and started the daemon. It works. Yay.'
+Test1. We configured DHCP and started the daemon. It works. Yay.
