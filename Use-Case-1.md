@@ -23,5 +23,5 @@ As a big market company, we want reliable Internet connection to all sites so th
 
 ## End result
 
-Customer company have access to Internet.
+Customer company have access to Internet in all it's sites.
 
