@@ -10,3 +10,14 @@ Actor: Customer
 
 + The operator sees that it's customer has changed to other operator.
 + It calls to customer, asks why he/she is leaving, tells why not to change, and if possible, gives better offer. 
+
+## Blueprint diagram
+
+![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase7.png)
+
+## Exceptions
+
+## End result
+
+The operator has tried to hold it's customer.
+
