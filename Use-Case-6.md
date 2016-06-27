@@ -15,3 +15,9 @@ Actor: Customer
 ## Blueprint diagram
 
 ![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase6.png)
+
+## Exceptions
+
+| Code | Name | What to do |
+| :---: | :---: | :---: |
+| Ex1 | The customer wants to change to use connection of other operator | Try to solve problem quickly and tell about benefits of this operator |
