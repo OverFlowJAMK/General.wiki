@@ -1,6 +1,6 @@
 ## Installation of ONOS:
 
-An user needs to be root, and then need to go to home- directory of root- user.  
+A user needs to be root, and then need to go to home- directory of root- user.  
 
 ```sudo su```
 ```cd /root```
