@@ -1,0 +1,12 @@
+As a customer I want to change an operator because other operator gives better offer.
+
+Actor: Customer
+
+## Preinformation
+
++ The customer have been using our connection, but is going to change operator.
+
+## Use case description
+
++ The operator sees that it's customer has changed to other operator.
++ It calls to customer, asks why he/she is leaving, tells why not to change, and if possible, gives better offer. 
