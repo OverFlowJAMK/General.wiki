@@ -5,7 +5,7 @@ An user needs to be root, and then need to go to home- directory of root- user.
 ```sudo su```
 ```cd /root```
 
-The ONOS were installed to admin1- device. In the first step of installation Java were installed by command:
+### 1st Step:  Installing Java:
 
  ```apt-get update && \```
 
@@ -23,7 +23,7 @@ The ONOS were installed to admin1- device. In the first step of installation Jav
 
  ```apt-get clean && apt-get purge.```
 
-In the second step an ONOS is downloaded and unzipped:
+### 2nd Step: ONOS is downloaded and unzipped:
 
 ```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \```
 
@@ -33,7 +33,7 @@ In the second step an ONOS is downloaded and unzipped:
 
 ONOS- directory is also named "onos".
 
-In the third step exports were performed:
+### 3rd Step: exports were performed:
 
 ```export HOME=/root```
 
@@ -51,7 +51,7 @@ In the third step exports were performed:
 
 ```export ONOS_IP=rajapinnan_ip_osoite(esim 10.0.0.8)```
 
-The fourth step starts by changing a directory by the command:
+### 4th Step: changing a directory by the command:
  
 ```cd /root/onos/bin```
 
