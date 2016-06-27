@@ -21,3 +21,7 @@ Actor: Customer
 | Code | Name | What to do |
 | :---: | :---: | :---: |
 | Ex1 | The customer wants to change to use connection of other operator | Try to solve problem quickly and tell about benefits of this operator |
+
+## End result
+
+The customer has properly working connection from our operator.
