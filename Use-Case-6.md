@@ -11,3 +11,7 @@ Actor: Customer
 + The customer calls to operator's customer service and tells what has gone wrong.
 + The customer service try to fix the problems.
 + If problem can't be solved through phone, other solutions are proposed.
+
+## Blueprint diagram
+
+![Kuva] ()
