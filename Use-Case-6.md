@@ -1,0 +1,13 @@
+As a customer, I want that my connection can be fixed from problems.
+
+Actor: Customer
+
+## Preinformation
+
++ The customer has bought new connection from operator, but can't have Internet access because connection isn't working properly.
+
+## Use case description
+
++ The customer calls to operator's customer service and tells what has gone wrong.
++ The customer service try to fix the problems.
++ If problem can't be solved through phone, other solutions are proposed.
