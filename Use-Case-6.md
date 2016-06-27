@@ -14,4 +14,4 @@ Actor: Customer
 
 ## Blueprint diagram
 
-![Kuva] ()
+![Kuva] (https://github.com/OverFlowJAMK/General/blob/master/Blueprint_usecase6.png)
