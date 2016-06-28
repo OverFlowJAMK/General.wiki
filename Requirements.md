@@ -6,3 +6,13 @@
 |3|Operator's web pages need to be simple enough for customers to browse||Web page||
 |4|Fieldworker need to be at a place in 45 minutes||Maintenance/correction||
 |5|SDN- controller needs to be configured and functioning properly|Technical|Network||
+|6|Router needs to forward traffic properly|Technical|Network||
+|7|Router needs to avoid bottlenecks|Technical|Network||
+|8|DNS- server needs to forward traffic|Technical|Network||
+|9|DNS- server needs to create local domain|Technical|Network||
+|10|DNS- server needs to cache addresses -> names|Technical|Network||
+|11|DNS- server needs to convert local IP-addresses to names|Technical|Network||
+|12|DHCP- daemon needs to work properly|Technical|Network||
+|13|DHCP- daemon needs to lease IP-addresses|Technical|Network||
+|14|DHCP- daemon needs to create sub-networks|Technical|Network||
+|15|DHCP- daemon needs to have IP- range|Technical|Network||
