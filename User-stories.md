@@ -1,4 +1,4 @@
-A big market company that needs reliable Internet connection to all sites so that transactions can be managed.
+As a big market company, we want reliable Internet connection to all sites so that we can manage transactions.
 
 A data center that needs reliable and fast Internet connection for access to services.
 
