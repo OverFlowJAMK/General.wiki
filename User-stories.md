@@ -4,7 +4,7 @@ A data center that needs reliable and fast Internet connection for access to ser
 
 As a clothing company, we want fast enough and reliable Internet connection so that we can have online customer service in our company.
 
-A customer who needs telephone number to call if problems with connection occurs.
+As a customer, I want to be able to upgrade/downgrade my Internet- plan so that I have connection that fits my needs.
 
 A customer who needs an ability to upgrade/downgrade an Internet- plan for fitting the needs.
 
