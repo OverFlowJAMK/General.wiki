@@ -1,5 +1,9 @@
 The OverFlow- company has builded the Software Defined Network, and the company operates as an network-operator. The company's devices are locating in operator's classroom D406. The company also provides Internet access for two companies, for IoTitude, which is working in classroom D407, and for KUMOS, which is working in classroom D421.
 
+## Implementation
+
+Link to company's [technical documentation] (https://github.com/OverFlowJAMK/General/wiki/Documentation-in-English)
+
 ## General requirements
 
 |Requirement number|Description|Type|Section|Priority|
