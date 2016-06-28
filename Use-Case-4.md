@@ -1,4 +1,4 @@
-As a customer, I want to be able to upgrade/downgrade my Internet- plan so that I have connection that fits my needs
+As a customer, I want to be able to upgrade/downgrade my Internet- plan so that I have connection that fits my needs.
 
 ## Diagram
 
