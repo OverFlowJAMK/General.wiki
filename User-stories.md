@@ -2,7 +2,7 @@ A big market company that needs reliable Internet connection to all sites so tha
 
 A data center that needs reliable and fast Internet connection for access to services.
 
-A clothing company that needs an Internet connection to advertisement.
+As a clothing company, we want fast enough and reliable Internet connection so that we can have online customer service in our company.
 
 A customer who needs telephone number to call if problems with connection occurs.
 
