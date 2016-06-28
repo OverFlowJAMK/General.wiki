@@ -1,3 +1,6 @@
+The OverFlow- company has builded the Software Defined Network, and the company operates as an network-operator. The company's devices are locating in operator's classroom D406. The company also provides Internet access for two companies, for IoTitude, which is working in classroom D407, and for KUMOS, which is working in classroom D421.
+
+## General requirements
 
 |Requirement number|Description|Type|Section|Priority|
 |:---:|:---:|:---:|:---:|:---:|
@@ -6,6 +9,11 @@
 |3|Operator's web pages need to be simple enough for customers to browse||Web page||
 |4|Fieldworker need to be at a place in 45 minutes||Maintenance/correction||
 |5|SDN- controller needs to be configured and functioning properly|Technical|Network||
+
+## Technical requirements
+
+|Requirement number|Description|Type|Section|Priority|
+|:---:|:---:|:---:|:---:|:---:|
 |6|Router needs to forward traffic properly|Technical|Network||
 |7|Router needs to avoid bottlenecks|Technical|Network||
 |8|DNS- server needs to forward traffic|Technical|Network||
