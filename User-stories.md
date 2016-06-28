@@ -1,6 +1,6 @@
 As a big market company, we want reliable Internet connection to all sites so that we can manage transactions.
 
-A data center that needs reliable and fast Internet connection for access to services.
+As a datacenter, we want reliable and fast Internet connection so that we can provide access to services.
 
 As a clothing company, we want fast enough and reliable Internet connection so that we can have online customer service in our company.
 
