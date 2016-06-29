@@ -1,4 +1,4 @@
-The OverFlow- company has builded the Software Defined Network, and the company operates as an network-operator. The company's devices are locating in operator's classroom D406. The company also provides Internet access for two companies, for IoTitude, which is working in classroom D407, and for KUMOS, which is working in classroom D421.
+The imaginary company called OverFlow has builded the Software Defined Network, and the company operates as an network-operator in imaginary town called IOTCity. The company's devices are locating in operator's classroom D406. The company also provides Internet access for two imaginary companies, for IoTitude, which is working in classroom D407, and for KUMOS, which is working in classroom D421.
 
 ## Implementation
 
@@ -48,7 +48,9 @@ Link to company's [technical documentation] (https://github.com/OverFlowJAMK/Gen
 Severity levels: 1 = less serious, 5 = more serious
 Probability levels: 1 = less probable, 5 = more probable
 
-## Overall picture of IoTcity
+## Overall picture of IOTCity
+
+OverFlow- company is operating in  
 
 ![IoTcity] (https://github.com/OverFlowJAMK/General/blob/master/overall.png)
 
