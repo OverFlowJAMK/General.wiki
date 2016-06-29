@@ -28,3 +28,6 @@ Link to company's [technical documentation] (https://github.com/OverFlowJAMK/Gen
 |13|DHCP- daemon needs to lease IP-addresses|Technical|Network||
 |14|DHCP- daemon needs to create sub-networks|Technical|Network||
 |15|DHCP- daemon needs to have IP- range|Technical|Network||
+
+## Business Model Canvas
+![Business Model Canvas] (https://github.com/OverFlowJAMK/General/blob/master/BUSINESSMODELCANVAS.png)
