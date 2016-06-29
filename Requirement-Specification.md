@@ -48,3 +48,5 @@ Link to company's [technical documentation] (https://github.com/OverFlowJAMK/Gen
 Severity levels: 1 = less serious, 5 = more serious
 Probability levels: 1 = less probable, 5 = more probable
 
+
+
