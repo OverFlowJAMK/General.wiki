@@ -93,7 +93,7 @@ OverFlow is a service provider, and is providing Software Defined Network- solut
 
 ![Pohjakuva](https://github.com/OverFlowJAMK/General/blob/master/Pohjakuva.png)
 ![Verkkoportti 407-luokassa](https://github.com/OverFlowJAMK/General/blob/master/20160608_104129.jpg)
-The connections between networks of different classrooms were implemented by switching a port 41.H01.21 from SDN-operator's room (D406) to a port 41.H13.11 from Kumos- company's room (D421). The ports used for connection between SDN-operator and general working room (D407) were 41.H01.23 in SDN- operator's room and 41.H03.06 in general working room.
+The connections between networks of different classrooms were implemented by switching a port 41.H01.21 from SDN-operator's room (D406) to a port 41.H13.11 from Kumos- company's room (D421). The ports used for connection between SDN-operator and general working room (D407) were 41.H01.23 in SDN- operator's room and 41.H03.06 in general working room, and later also another connection were established between those classrooms, 41.H01.13 in operator's room, and 41.H04.12 in general classroom.
 
 If set-controller- command is performed after del-controller- command, and no connection is established ((connection_is = true) is not shown), a flow needs to be installed manually with command ```ovs-ofctl add-flow br0 action=normal```.
 
