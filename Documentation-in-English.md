@@ -97,3 +97,7 @@ The connections between networks of different classrooms were implemented by swi
 
 If set-controller- command is performed after del-controller- command, and no connection is established ((connection_is = true) is not shown), a flow needs to be installed manually with command ```ovs-ofctl add-flow br0 action=normal```.
 
+## Network topology
+
+![Topology] (https://github.com/OverFlowJAMK/General/blob/master/Topologia05072016.png)
+
