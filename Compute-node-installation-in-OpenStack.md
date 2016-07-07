@@ -212,8 +212,8 @@ cfg.StrOpt('of_interface', default='ovs-ofctl',
        help=_("OpenFlow interface to use.")),
 ```
 As for the last thing you will need to cp the pulled dummy/ here:  
-`/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/openflow/`  
-Which then should look like this:  
+`/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/openflow/` <br>
+<br>Which then should look like this:  
 `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/openflow/dummy/`  
 
 #### As the last step you will need to reboot your device
