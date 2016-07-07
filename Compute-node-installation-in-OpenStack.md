@@ -8,6 +8,7 @@ Compute1: 10.0.0.2
 Compute2: 10.0.0.3
 ***
 ###### Do not install any components under root - user.
+###### NOTE: our OpenStack configuration gives us the full control of iptables instead of OpenStack controlling them. 
 ***
 
 
@@ -18,7 +19,8 @@ Compute2: 10.0.0.3
 
 #### Install chrony and configure it.
 `#sudo apt-get install chrony`<br>    
-Configure file: `/etc/chrony/chrony.conf`<br>
+Configure file: <br>
+`/etc/chrony/chrony.conf`<br>
 `...`  
 `#fails they will be discarded.  Thus under some circumstances it is `  
 `#better to use IP numbers than host names.`  
@@ -123,9 +125,96 @@ Should return values greater than 0 if it is ON.
 <br>
 
 ##### Pull Debs from repository and install OVS - deb packages
-`git clone -b debs https://github.com/OverFlowJAMK/General.git`<- Clone our ovs debs 2.5.1 and also later needed files. 
+`git clone -b debs https://github.com/OverFlowJAMK/General.git`<- Clone our ovs debs 2.5.1 and also later needed files.   
+cd to debs folder.  
+Run following commands:  
+`#sudo dpkg -i *.deb`  
+`#sudo apt-get install -f`  
+
+#### Configure ml2_conf.ini, openvswitch_agent.ini, neutron.conf
+First let's configure <br>
+`/etc/neutron/neutron.conf`  
+```
+[DEFAULT]
+auth_strategy = keystone
+core_plugin = ml2
+rpc_backend = rabbit
+
+[agent]
+root_helper = sudo /usr/bin/neutron-rootwrap /etc/neutron/rootwrap.conf
 
 
+[keystone_authtoken]
+auth_uri = http://10.0.0.1:5000
+memcached_servers = 10.0.0.1:11211
+auth_type = password
+auth_url = http://10.0.0.1:35357
+project_domain_name = default
+user_domain_name = default
+project_name = service
+username = neutron
+password = adminuser
 
+[oslo_messaging_rabbit]
+rabbit_host = 10.0.0.1
+rabbit_userid = openstack
+rabbit_password = adminuser
+```  
+Next let's configure <br>
+`/etc/neutron/plugins/ml2/ml2_conf.ini`  
+```
+[ml2]
+type_drivers = local,flat,vlan
+tenant_network_types =
+mechanism_drivers = openvswitch
+extension_drivers = port_security
 
+[ml2_type_flat]
+flat_networks = * 
 
+[ml2_type_vlan]
+network_vlan_ranges = provider
+
+[securitygroup]
+firewall_driver = neutron.agent.linux.iptables_firewall.OVSHybridIptablesFirewallDriver #Configure this one as you need. if you need.
+enable_ipset = true
+```  
+Next file is <br> 
+`/etc/neutron/plugins/ml2/openvswitch_agent.ini`  
+```
+[ovs]
+bridge_mappings = provider:br-provider #<<<----- VERY IMPORTANT if you want to connect computes
+of_interface = dummy
+of_listen_address = 10.0.0.8 #<-- your controller's IP-address
+of_listen_port = 6633 #<-- controller's port number
+
+[securitygroup]
+firewall_driver = neutron.agent.firewall.NoopFirewallDriver
+enable_security_group = False
+```
+
+#### Configure dummy
+First file will be <br> `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/main.py`  
+```
+_main_modules = {
+    'ovs-ofctl': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
+                 'ovs_ofctl.main',
+    'native': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.'
+                 'native.main',
+    'dummy': 'neutron.plugins.ml2.drivers.openvswitch.agent.openflow.' #<<-- this line
+                 'dummy.main', #<<-- and this
+}
+```  
+Second file will be <br> `/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/common/config.py`
+```
+cfg.StrOpt('of_interface', default='ovs-ofctl',
+       choices=['ovs-ofctl', 'native', 'dummy'], #<<-- this line
+       help=_("OpenFlow interface to use.")),
+```
+As for the last thing you will need to cp the pulled dummy/ here:  
+`/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/openflow/`  
+Which then should look like this:  
+`/usr/lib/python2.7/dist-packages/neutron/plugins/ml2/drivers/openvswitch/agent/openflow/dummy/`  
+
+#### As the last step you will need to reboot your device
+`#sudo reboot`  
