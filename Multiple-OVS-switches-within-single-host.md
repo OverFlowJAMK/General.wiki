@@ -29,7 +29,7 @@ sudo ip link add veth0 type veth peer name veth1
 sudo ifconfig veth0 up && sudo ifconfig veth1 up
 sudo ovs-vsctl add-br br1
 sudo ovs-vsctl add-port br0 veth0 && sudo ovs-vsctl add-port br1 veth1
-sudo ovs-vsctl del-port br0 eth1 #optional
-sudo ovs-vsctl add-port br1 eth1 #optional
+#sudo ovs-vsctl del-port br0 eth1 #optional
+#sudo ovs-vsctl add-port br1 eth1 #optional
 sudo ovs-vsctl set-controller br1 tcp:10.0.0.1:6633
 ```
