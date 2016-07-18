@@ -7,30 +7,23 @@ A user needs to be root, and then need to go to home- directory of root- user.
 
 ### 1st Step:  Installing Java:
 
- ```apt-get update && \```
-
- ```echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \```
-
- ```echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \```
-
- ```echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \```
-
- ```apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \```
-
- ```apt-get update && \```
-
- ```apt-get install -y oracle-java8-installer oracle-java8-set-default && \```
-
- ```apt-get clean && apt-get purge.```
+```
+apt-get update && \
+echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections && \
+echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee /etc/apt/sources.list.d/webupd8team-java.list && \
+echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list && \
+apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886 && \
+apt-get update && \
+apt-get install -y oracle-java8-installer oracle-java8-set-default && \
+apt-get clean && apt-get purge
+```
 
 ### 2nd Step: ONOS is downloaded and unzipped:
-
-```wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \```
-
-```tar -xf onos-1.5.1.tar.gz && \```
-
-```mv onos-1.5.1 onos```
-
+```
+wget http://downloads.onosproject.org/release/onos-1.5.1.tar.gz && \
+tar -xf onos-1.5.1.tar.gz && \
+mv onos-1.5.1 onos
+```
 ONOS- directory is also named "onos".
 
 ### 3rd Step: exports were performed:
